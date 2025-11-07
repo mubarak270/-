@@ -1,0 +1,5 @@
+{
+  "name": "Overtime Manager Pro",
+  "description": "A mobile-friendly application for employees to calculate, track, and manage their overtime hours and earnings. Features include income vs. expense tracking, monthly history with charts, and PDF report generation.",
+  "requestFramePermissions": []
+}
